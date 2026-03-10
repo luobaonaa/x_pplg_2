@@ -1,0 +1,114 @@
+body {
+    background-color: #629FAD;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 40px;
+}
+
+/* Card Form */
+.balok {
+    background-color: #ffffff;
+    padding: 30px;
+    width: 650px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px #385b6040;
+    margin-bottom: 40px;
+    border-left: 8px solid #0C2C55;
+}
+
+/* Judul */
+h1 {
+    color: #0C2C55;
+    margin-top: 0;
+
+}
+
+/* Input */
+input[type="text"] {
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid #0C2C55;
+    width: 60%;
+    outline: none;
+    transition: 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #629FAD;
+}
+
+/* Tombol */
+input[type="submit"],
+button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 10px;
+    background-color: #629FAD;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+input[type="submit"]:hover,
+button:hover {
+    background-color: #36656B;
+}
+
+hr {
+    border: none;
+    height: 3px;
+    background-color: #0C2C55;
+    margin: 30px 0;
+    border-radius: 5px;
+}
+
+.daftar {
+    background-color: #ffffff;
+    padding: 30px;
+    width: 650px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px #385b6040;
+    margin-bottom: 40px;
+    border-left: 8px solid #0C2C55;
+}
+
+/* Table */
+table {
+    border-collapse: collapse;
+    width: 650px;
+    box-shadow: 0 10px 25px #385b6040;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #629FAD;
+    color: #ffffff;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #ffffff;
+}
+
+tr:hover {
+    background-color: #EDEDCE;
+}
+
+/* Link */
+a {
+    text-decoration: none;
+    color: #36656B;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #629FAD;
+}

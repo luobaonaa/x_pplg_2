@@ -1,0 +1,213 @@
+<html>
+
+<head>
+    <title>Best Memories 2025</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ffffff, #dadada);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .folder-screen {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            transition: opacity 0.8s ease;
+        }
+
+        .folder {
+            width: 220px;
+            height: 160px;
+            background: #ffcc66;
+            border-radius: 10px;
+            position: relative;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            animation: float 2s infinite ease-in-out;
+        }
+
+        .folder::before {
+            content: "";
+            position: absolute;
+            top: -25px;
+            left: 20px;
+            width: 90px;
+            height: 35px;
+            background: #ffdd88;
+            border-radius: 8px 8px 0 0;
+        }
+
+        .folder p {
+            text-align: center;
+            margin-top: 60px;
+            font-weight: 600;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .content {
+            display: none;
+            animation: fadeIn 1s ease forwards;
+            padding: 20px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        header {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.85);
+            padding: 30px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.2em;
+        }
+
+        section {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        h2 {
+            color: #b9b9b9;
+        }
+
+        img {
+            width: 100%;
+            max-width: 320px;
+            border-radius: 15px;
+            margin: 10px;
+            transition: transform 0.3s;
+        }
+
+        img:hover {
+            transform: scale(1.05);
+        }
+
+        .image-wrap {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            opacity: 0.8;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="folder-screen" id="folderScreen">
+        <div class="folder" onclick="openFolder()">
+            <p>📁 Best Memories 2025</p>
+        </div>
+    </div>
+    <div class="content" id="content">
+        <header>
+            <h1>✨ Best Memories in 2025 ✨</h1>
+            <p>buat dua-dua nya karena kenapa engga</p>
+        </header>
+        <section>
+            <h2>Pengalaman Terbaik</h2>
+            <p>
+                pengalaman terbaik saya di 2025 adalah Ketika natal tiba saya akhirnya mendapatkan salah satu keinginan
+                saya dari dulu
+                yaitu mempunyai fingerboard. sebelumnya saya ingin mendapatkan fingerboard tetapi saat itu saya bingung
+                jenis
+                fingerboard mana yang cocok dengan saya. akhirnya saat natal tiba, saya pergi jalan-jalan ke mall lalu
+                tidak sengaja
+                bertemu dengan fingerboard tech deck performance series dengan diskon natal setengah harga dari sekitar
+                300k menjadi
+                149k. disitu saya sangat kegirangan karena fingerboard tersebut sangat susah ditemukan secara online
+                maupun offline
+                terlebih lagi dengan performa yang bagus. tanpa basa basi lagi saya langsung beli dan mencoba nya, wow
+                bagus sekali
+                empuk enak berbanding fingerboard peni yang keras.. beberapa hari kemudian saya jalan-jalan lagi dan wow
+                saya hoki lagi
+                main mesin capit di ohsome dapet 6 plushies.
+            </p>
+            <div class="image-wrap">
+                <img src="tu.jpg" alt="Fingerboard">
+                <img src="wa.jpg" alt="Plushies">
+            </div>
+        </section>
+
+        <section>
+            <h2>Bulan Tersigma: April</h2>
+            <p>
+                menurut saya bulan terbaik di tahun 2025 itu april karena banyak sekali kenangan Bersama teman-teman,
+                dimana saya
+                mengunjungi rumah teman saya untuk bermain, lalu kenangan bermain badminton, merayakan ulang tahun
+                teman, nonton bareng.
+                tetapi menurut saya yang paling saya ingat adalah saat merayakan ulang tahun teman saya yaitu freya.
+                disitu saya, peni,
+                grace, freya, dan juga jill jalan-jalan ke lippo. kita makan bareng, timezone bareng dan sampai Waktu
+                itu jill berhasil
+                dapet plushy mesin capit. lalu kita main bump car di timezone dan setelah itu kita menikmati Waktu
+                Bersama.
+            </p>
+
+            <div class="image-wrap">
+                <img src="ga.jpg" alt="Teman-teman">
+                <img src="pat.jpg" alt="Ulang Tahun Freya">
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2025 — Dibuat dari kenangan paling tersigma</p>
+        </footer>
+    </div>
+
+    <script>
+        function openFolder() {
+            document.getElementById("folderScreen").style.opacity = "0";
+            setTimeout(() => {
+                document.getElementById("folderScreen").style.display = "none";
+                document.getElementById("content").style.display = "block";
+            }, 800);
+        }
+    </script>
+
+</body>
+
+</html>

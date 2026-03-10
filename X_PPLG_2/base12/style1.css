@@ -1,0 +1,62 @@
+body {
+    background-color: #629FAD;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 200px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Card Edit */
+.edit-box {
+    background-color: #ffffff;
+    padding: 35px;
+    width: 500px;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px #385b6040;
+    border-top: 8px solid #0C2C55;
+}
+
+h1 {
+    color: #0C2C55;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #36656B;
+    margin-bottom: 25px;
+}
+
+/* Input */
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: 2px solid #0C2C55;
+    margin-bottom: 20px;
+    outline: none;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+input[type="text"]:focus {
+    border-color: #629FAD;
+}
+
+/* Tombol */
+input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    background-color: #629FAD;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover {
+    background-color: #36656B;
+}
